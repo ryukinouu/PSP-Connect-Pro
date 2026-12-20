@@ -3,14 +3,16 @@
 Part of PSP-Connect Pro. Copyright (C) 2026 Mahir Hassan. All rights reserved.
 Not covered by the licence of the files outside this folder.
 
-This folder is what the Pro version adds to PSP-Connect's PC programs: adding a friend first,
-inviting friends, and the check of Raven Suite Pro's entitlement (`connect.friends`). Nothing
-changes on the PSP: its files are the base version's, byte for byte.
+This folder is what the Pro version adds to PSP-Connect's PC programs: Find players (the open rooms
+for the game the PSP plays), and the check of Raven Suite Pro's entitlement (`connect.find-players`;
+an entitlement made before 1.3.0 names `connect.friends` instead, which counts too). Nothing changes
+on the PSP: its files are the base version's, byte for byte. Friends and invites have been free
+since 1.3.0.
 
 | File | What it is |
 |---|---|
 | `app/entitlement.rs` | The module `pspconnect::pro`: reads the hub's `entitlement.json` and checks its signature, this PC and the dates, as Raven Suite's `docs/entitlement.md` says. Nothing in it goes online. |
-| `app/friends_pro.rs` | Continues the friends worker of `pc/app/src/friends.rs`: `add_first` and `invite`, and the tests of two PCs becoming friends. |
+| `app/rooms_pro.rs` | Continues the friends worker of `pc/app/src/friends.rs`: `find_rooms` (the DHT's addresses for the game, each asked about its room with `pspconnect_tunnel::ask`) and `open_rooms` (only the host's own answers for the game), with their tests. |
 
 ## Building
 

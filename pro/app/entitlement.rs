@@ -19,7 +19,9 @@ use ring::signature::{UnparsedPublicKey, ED25519};
 
 use crate::system::{hub_dir, now};
 
-/// Friends and invites: adding a friend first, and inviting friends (friends_pro.rs).
+/// Find players: the open rooms for the PSP's game (rooms_pro.rs).
+pub const FIND_PLAYERS: &str = "connect.find-players";
+/// Friends' id, Pro until Find players took its place: an entitlement made before names it.
 pub const FRIENDS: &str = "connect.friends";
 
 /// The last paragraph of "About PSP-Connect" in the Pro version.
