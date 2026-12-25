@@ -1,5 +1,4 @@
-// Part of PSP-Connect Pro. Copyright (C) 2026 Mahir Hassan. All rights reserved.
-// Not covered by the licence of the files outside this folder.
+// Part of PSP-Connect Pro. Copyright (C) 2026 Mahir Hassan. Licensed under GPL-3.0-or-later (see LICENSE).
 
 //! What Raven Suite Pro adds to rooms (pc/app/src/rooms.rs, run by the worker of
 //! pc/app/src/friends.rs): Find players, the open rooms for the game the PSP plays. The DHT

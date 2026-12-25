@@ -1,7 +1,7 @@
 # PSP-Connect Pro
 
-Part of PSP-Connect Pro. Copyright (C) 2026 Mahir Hassan. All rights reserved.
-Not covered by the licence of the files outside this folder.
+Part of PSP-Connect Pro. Copyright (C) 2026 Mahir Hassan. Licensed under GPL-3.0-or-later,
+like the rest of the repository (see LICENSE).
 
 This folder is what the Pro version adds to PSP-Connect's PC programs: Find players (the open rooms
 for the game the PSP plays), and the check of Raven Suite Pro's entitlement (`connect.find-players`;
